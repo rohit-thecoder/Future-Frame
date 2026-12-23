@@ -1,3 +1,7 @@
 Use Node 24 and npm. In this folder run npm ci, npm test and npm run dev. Open the localhost URL printed by Vite. For production run npm run build then npx vite preview. Do not open index.html via file://.
 Vite serves the local template experience. For live AI use Vercel Functions with npx vercel dev and server environment variables from .env.example. Never commit a real key. Image requests require ENABLE_IMAGES=true and incur separate charges. Leave the key unset for manual mode.
 Edit personal.js to change the public story and goal list. Keep six tasks in chronological order per goal. Replace public/0.webp through 5.webp with square photos you may use. Rebuild after changes. Browser edits affect only your personal workspace. Save a JSON backup before replacing a workspace or clearing storage.
+
+## Gemini and Groq
+Copy .env.example to .env.local. Set GEMINI_API_KEY and/or GROQ_API_KEY using fresh credentials in Vercel Environment Variables. Never put secrets in browser code. Redeploy after changes. Run npx vercel dev for local API routes. No OpenAI API key is required.
+Gemini 3.5 Flash Lite is the default text provider. AI_PRIMARY=groq reverses the order. Missing keys are skipped. Invalid, failed or throttled responses can send the same prompt to the second configured provider. Use a single key to disable fallback. Optional image generation uses Gemini only, requires model access and ENABLE_IMAGES=true, and may incur charges. Rate limiting is per warm instance. Set provider spending caps and deployment-level abuse controls before public use.

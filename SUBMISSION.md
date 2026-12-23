@@ -9,7 +9,7 @@ I built a multi-agent system and found myself asking a harder question. How woul
 
 OpenAI usage
 
-ChatGPT helped develop the narrative, code and imagery. Optional server requests can propose structured plans and scene revisions. The demo works locally with deterministic calculations and editable templates.
+ChatGPT helped develop the narrative, code and imagery. Optional Gemini and Groq server requests can propose structured plans and scene revisions. The demo works locally with deterministic calculations and editable templates.
 
 45–60 second narration
 
